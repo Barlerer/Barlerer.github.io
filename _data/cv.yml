@@ -1,40 +1,35 @@
 cv:
   name: Bar Lerer
+  label: Lead Software Engineer
   email: barlerer@gmail.com
+  summary: "Lead Software Engineer at Cadence building AI for chip verification: regression learning, explainable ML, LLM agents. First-author SIAM SISC paper and ICLR 2024 workshop on deep-learning preconditioners; M.Sc. in Computer Science, GPA 95."
+
+  address:
+    city: Beer Sheva
+    region: Israel
 
   social_networks:
     - network: LinkedIn
       username: bar-lerer
 
   sections:
-    Education:
-      - institution: Ben-Gurion University of the Negev
-        area: Computer Science
-        studyType: M.Sc
-        date: 2023
-        highlights:
-          - "GPA: 95"
-          - "Research topic: Using Deep Learning to solve the Helmholtz equation"
-
-      - institution: Delft University of Technology
-        area: Computer Science and Engineering
-        studyType: B.Sc
-        date: 2021
-        highlights:
-          - "Israeli GPA: 86"
-
     Experience:
       - company: Cadence Design Systems
-        position: Software Engineer
-        start_date: 2023-05
+        position: Lead Software Engineer, Verisium AI-Driven Verification Platform
+        location: Petah Tikva, Israel
+        start_date: 2023-04
         end_date: present
         highlights:
-          - Designed and implemented smart regression features
-          - Collaborating with multiple teams across the company to innovate and develop cutting-edge products
-          - Integration and development of AI solutions onto existing products for higher efficiency
+          - "Built the regression-learning model for **Verisium AutoFocus**: learns from past random regressions, statistically sampling test-to-coverage-bin hit distributions to predict which tests to run"
+          - Implemented signal-fanout analysis for AutoFocus that traces how a design change propagates to other components, selecting efficient coverage paths through path pruning and rareness filtering
+          - Developed an unreleased ML product that uncovers hidden relationships in regression data, using LightGBM with SHAP explanations to identify which factors drive outcomes
+          - "**Best Demo Award**, Cadence Innovation Conference Israel: built and presented an agentic code-review system, LLM agents (GitHub Copilot CLI with a custom MCP server for Perforce/Swarm) reviewing changes against domain-specific rules"
+          - Prototyped an agentic, RAG-based workflow that monitors git commits, classifies whether each change is user-facing, and proposes the matching documentation fix
+          - Prototyped parallel regression ranking for Verisium Manager, using PCA and clustering to split the ranking computation across processes
 
       - company: Ben-Gurion University of the Negev
         position: Teaching Assistant
+        location: Beer Sheva, Israel
         start_date: 2021-10
         end_date: 2023-10
         highlights:
@@ -45,6 +40,7 @@ cv:
 
       - company: Delft University of Technology
         position: Teaching Assistant
+        location: Delft, Netherlands
         start_date: 2020-09
         end_date: 2021-09
         highlights:
@@ -55,6 +51,7 @@ cv:
 
       - company: The Web Information Systems Research Group (TU Delft)
         position: Research Engineer
+        location: Delft, Netherlands
         start_date: 2020-07
         end_date: 2021-06
         highlights:
@@ -63,7 +60,8 @@ cv:
           - Using NLP techniques for personalized conversations, and using a RabbitMQ for a robust communication protocol between servers and users
 
       - company: KPMG
-        position: Software Engineering Internship
+        position: Software Engineering Intern
+        location: Rotterdam, Netherlands
         start_date: 2020-04
         end_date: 2020-07
         highlights:
@@ -71,24 +69,65 @@ cv:
           - Created deployment pipeline, running static analysis, unit and integration tests and continuous deployment of Docker containers to Microsoft Azure
           - Built an extensive back-end service using Flask, Redis and PostgreSQL, which employs heuristic estimations to evaluate humans from bots
 
+    Publications:
+      - title: Multigrid-Augmented Deep Learning Preconditioners for the Helmholtz Equation using Compact Implicit Layers
+        authors:
+          - Bar Lerer
+          - Ido Ben-Yair
+          - Eran Treister
+        publisher: SIAM Journal on Scientific Computing 46(5), S123–S144
+        date: 2024
+        url: https://arxiv.org/abs/2306.17486
+        summary: "**Lerer, B.**, Ben-Yair, I., & Treister, E. Also presented at the ICLR 2024 Workshop on AI for Differential Equations in Science. arXiv:2306.17486"
+
+      - title: An Exploratory Study on Conversational Agents Using Dynamic Conversation Styles
+        authors:
+          - Bar Lerer
+        publisher: Bachelor's thesis, TU Delft
+        date: 2021
+        url: http://resolver.tudelft.nl/uuid:710f265b-113d-4b72-ba4b-b89be44e360f
+        summary: "**Lerer, B.** TU Delft Repository"
+
+    Education:
+      - institution: Ben-Gurion University of the Negev
+        location: Beer Sheva, Israel
+        area: Computer Science
+        studyType: M.Sc.
+        start_date: 2021-10
+        end_date: 2023-07
+        highlights:
+          - "GPA: 95"
+          - Dean's List 2023
+          - "Thesis: learned preconditioner for the high-frequency Helmholtz equation, a U-Net CNN with implicit coarse-grid layers combined with multigrid; trained on grids up to 512² and generalized to unseen grids up to 4096² (16.7M unknowns)"
+
+      - institution: Delft University of Technology
+        location: Delft, Netherlands
+        area: Computer Science and Engineering
+        studyType: B.Sc.
+        start_date: 2018-09
+        end_date: 2021-09
+        highlights:
+          - "Israeli GPA: 86"
+
     Awards:
       - title: Dean's List
+        awarder: Ben-Gurion University of the Negev
         date: 2023
 
     Skills:
-      - name: Languages
-        keywords: "Python, Java, Scala"
-      - name: Frameworks
-        keywords: "PyTorch, Numpy, pandas, scikit-learn, Flask, Django"
-      - name: DevOps
-        keywords: "Docker, CI/CD, Linux, Git"
+      - name: ML & Data
+        keywords: "Python, PyTorch, scikit-learn, LightGBM, SHAP, pandas, NumPy, Cython, Numba"
+      - name: LLM Tooling
+        keywords: "LLM agents, RAG, MCP servers, GitHub Copilot CLI"
+      - name: Systems
+        keywords: "FastAPI, Docker, Linux, LSF, CI/CD, Git, Perforce"
+      - name: Also worked with
+        keywords: "Java, Scala, Flask, Django"
 
     Languages:
-      - name: Hebrew
-        summary: Native speaker
-      - name: English
-        summary: Fluent
+      - name: Spoken
+        summary: Hebrew, English
 
     Interests:
       - name: Hobbies
-        keywords: "Tennis, Scuba Diving"
+        keywords: "Tennis 🎾, Scuba Diving 🤿"
